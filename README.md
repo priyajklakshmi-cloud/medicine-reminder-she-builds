@@ -7,7 +7,7 @@
 <img width="1366" height="768" alt="Screenshot 2026-12-16 143208" src="https://github.com/user-attachments/assets/b10b869d-0f83-469e-b5f5-d8d96bfd1fb4" />
 <img width="1366" height="768" alt="Screenshot 2026-12-16 143318" src="https://github.com/user-attachments/assets/02f63fb5-5b36-45bf-81cb-7c7565fb2f87" />
 
-Live Website URL: https://medicine-reminder-she-builds-njhu.vercel.app?utm_source=chatgpt.com
+Live Website URL: https://medicine-reminder-she-builds-njhu.vercel.app
 
 
 
